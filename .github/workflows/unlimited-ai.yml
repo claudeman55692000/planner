@@ -21,7 +21,7 @@ jobs:
 
       - name: Install & Start Ollama Locally
         run: |
-          curl -fsSL https://ollama.com | sh
+          curl -fsSL https://ollama.com/install.sh
           ollama serve &
           sleep 5
           ollama pull qwen2.5-coder:3b
